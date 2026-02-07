@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Build a responsive interactive webpage that starts as a 404 'Page Not Found' screen with a Refresh button, then transitions to a Valentine invitation with YES/NO interactions, confetti, button-jumping behavior, and smooth UI styling/transitions without replacing the container.",
+  "architectural_notes": [
+    "Implement screen transitions by toggling visibility/classes (no full container replacement).",
+    "YES click: show agreement text, delay 1s then hide YES/NO, run confetti for 5s then stop/cleanup.",
+    "NO click: reposition button to random on-screen coordinates within viewport bounds; track click count; change gradient theme on each click; swap 💔 to 😭 after 2 NO clicks; continue until YES or reload."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-responsive-webpage-ui-that-initially-shows-a-404-style-screen-containing-the-text-page-not-found-and-a-centered-refresh-button",
+      "title": "Create a single responsive webpage UI that initially shows a 404-style screen containing the text \"Page Not Found\" and a centered \"Refresh\" button.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-when-the-refresh-button-is-clicked-transition-with-smooth-natural-animation-from-the-404-screen-into-a-valentine-invitation-screen-that-asks-will-you-be-my-valentine-and-shows-two-centered-buttons-labeled-yes-and-no",
+      "title": "When the \"Refresh\" button is clicked, transition (with smooth, natural animation) from the 404 screen into a Valentine invitation screen that asks: \"Will you be my Valentine?\" and shows two centered buttons labeled \"YES\" and \"NO\".",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-yes-button-behavior-clicking-yes-must-reveal-the-following-message-block-exactly-as-provided-including-punctuation-and-emoji-trigger-a-confetti-effect-that-lasts-5-seconds-then-disappears-and-smoothly-hide-both-the-yes-and-no-buttons-after-1-second",
+      "title": "Implement the \"YES\" button behavior: clicking \"YES\" must reveal the following message block exactly as provided (including punctuation and emoji), trigger a confetti effect that lasts 5 seconds then disappears, and smoothly hide BOTH the \"YES\" and \"NO\" buttons after 1 second.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-no-button-behavior-on-the-valentine-invitation-screen-each-click-on-no-must-make-the-no-button-jump-to-a-random-position-on-the-screen-remaining-fully-visible-within-the-viewport-and-also-change-the-soft-gradient-background-to-different-colors",
+      "title": "Implement the \"NO\" button behavior on the Valentine invitation screen: each click on \"NO\" must make the \"NO\" button jump to a random position on the screen (remaining fully visible within the viewport), and also change the soft gradient background to different colors.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-track-no-clicks-and-after-two-clicks-change-the-displayed-broken-heart-emoji-from-to-the-no-button-must-continue-jumping-on-subsequent-clicks-until-yes-is-clicked-or-the-page-is-reloaded",
+      "title": "Track \"NO\" clicks and after two clicks, change the displayed broken-heart emoji from \"💔\" to \"😭\". The \"NO\" button must continue jumping on subsequent clicks until \"YES\" is clicked or the page is reloaded.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-the-specified-design-requirements-across-both-screens-soft-gradient-background-rounded-edges-subtle-shadows-a-consistent-stylish-font-for-all-text-and-smooth-transitions-for-ui-changes-screen-changes-message-reveal-button-hide-background-transitions",
+      "title": "Apply the specified design requirements across both screens: soft gradient background, rounded edges, subtle shadows, a consistent stylish font for all text, and smooth transitions for UI changes (screen changes, message reveal, button hide, background transitions).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-interaction-logic-updates-the-ui-by-revealing-hiding-and-repositioning-existing-elements-rather-than-replacing-the-entire-container-and-ensure-the-page-works-instantly-on-load-no-extra-manual-initialization-needed",
+      "title": "Ensure the interaction logic updates the UI by revealing/hiding and repositioning existing elements rather than replacing the entire container, and ensure the page works instantly on load (no extra manual initialization needed).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-choose-and-apply-one-coherent-visual-theme-colors-typography-spacing-component-styling-suitable-for-a-playful-valentine-invitation-while-keeping-the-required-soft-gradient-look-avoid-a-blue-purple-dominant-palette",
+      "title": "Choose and apply one coherent visual theme (colors, typography, spacing, component styling) suitable for a playful Valentine invitation while keeping the required soft-gradient look; avoid a blue/purple-dominant palette.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create responsive 404-to-Valentine interactive webpage: initial 404 screen with Refresh transitions to 'Will you be my Valentine?' screen; YES reveals agreement message, hides buttons after 1s, triggers 5s confetti; NO jumps randomly, changes gradient colors, swaps 💔 to 😭 after 2 clicks; soft gradient, rounded corners, shadows, consistent font, smooth transitions; hide/reveal elements without replacing container.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Interactive 404-to-Valentine responsive page with YES/NO behaviors and confetti",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

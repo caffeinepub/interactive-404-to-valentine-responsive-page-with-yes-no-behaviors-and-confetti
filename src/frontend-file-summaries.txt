@@ -1,0 +1,9 @@
+{
+  "frontend/src/App.tsx": "Main app component that renders the Valentine404Page as the single interactive experience.",
+  "frontend/src/pages/Valentine404Page.tsx": "Core page component managing the 404-to-Valentine transition with YES/NO button interactions, confetti, emoji changes, and smooth animations using state-driven visibility.",
+  "frontend/src/components/valentine/ConfettiOverlay.tsx": "Canvas-based confetti animation component that renders colorful particles falling across the screen for 5 seconds.",
+  "frontend/src/components/valentine/EmojiBadge.tsx": "Presentational component displaying the emoji (💔 or 😭) with smooth transitions and hover effects.",
+  "frontend/src/lib/valentine/gradients.ts": "Utility providing a curated set of warm pastel gradient pairs (blush, peach, rose, cream) for background transitions.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized for warm Valentine theme (rose, pink, peach tones) and Inter font family.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with Inter font family and warm pastel color tokens aligned with the Valentine theme."
+}

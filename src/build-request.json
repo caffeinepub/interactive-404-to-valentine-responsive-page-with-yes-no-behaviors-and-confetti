@@ -1,0 +1,21 @@
+{
+  "kind": "build_request",
+  "title": "Match requested 404-to-Valentine interactive page behavior",
+  "priority": "normal",
+  "requirements": [],
+  "constraints": [
+    "Do not modify any files under frontend/src/components/ui (read-only UI components). Compose these components instead.",
+    "Do not modify files listed as immutable by the platform (frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui).",
+    "Backend must remain a single Motoko actor in backend/main.mo; only add backend logic if strictly necessary for the requested UI.",
+    "Do not replace the entire UI container during transitions; implement transitions via show/hide/reposition (class/style/state changes)."
+  ],
+  "nonGoals": [
+    "Add authentication, user accounts, or Internet Identity flows (not required for this UI).",
+    "Add backend persistence or data storage for clicks/state across reloads (not requested).",
+    "Add real-time features, messaging, notifications, or external integrations."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

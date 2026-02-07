@@ -1,0 +1,18 @@
+{
+  "backend/main.mo": "Empty Motoko actor defining a placeholder backend canister.",
+  "feature_evidence.json": "Feature evidence report with an empty features array.",
+  "frontend-file-summaries.txt": "Text map listing short summaries for various frontend files, mainly the Valentine404 UI components.",
+  "frontend/index.css": "Tailwind base and theme variable definitions for light/dark modes using OKLCH values.",
+  "frontend/index.html": "HTML entry point mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "Renders the Valentine404Page as the main application component.",
+  "frontend/src/components/valentine/ConfettiOverlay.tsx": "Canvas-based confetti animation rendering falling particles with resize handling.",
+  "frontend/src/components/valentine/EmojiBadge.tsx": "Styled circular badge showing a large emoji with hover scaling.",
+  "frontend/src/hooks/useActor.ts": "Creates and manages a backend actor tied to Internet Identity, invalidating queries when identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context and hooks managing Internet Identity auth, login flow, and persistence.",
+  "frontend/src/index.css": "Tailwind base styles plus OKLCH-themed CSS variables and Inter font setup.",
+  "frontend/src/lib/valentine/gradients.ts": "Exports a list of pastel OKLCH gradient pairs for themed backgrounds.",
+  "frontend/src/main.tsx": "Bootstraps React with QueryClient and InternetIdentityProvider, rendering App.",
+  "frontend/src/pages/Valentine404Page.tsx": "Interactive 404-to-Valentine page with YES/NO logic, moving NO button, gradients, emoji changes, and confetti.",
+  "frontend/tailwind.config.js": "Configures Tailwind with dark mode, custom OKLCH color palette, extended animations, typography, container queries, and animate plugins.",
+  "project_state.json": "Defines project state, requirements, and behavior specs for a 404-to-Valentine interactive webpage with YES/NO logic and animations."
+}
